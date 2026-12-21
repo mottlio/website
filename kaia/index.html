@@ -16,6 +16,15 @@
   .slide iframe { width: min(92vw, calc(88vh * 16 / 9)); aspect-ratio: 16 / 9; border: 0; border-radius: 12px;
                   background: #000; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
   .slide img { width: 100vw; height: 100vh; object-fit: contain; display: block; }
+  .sign { flex-direction: column; gap: 4vmin; text-align: center;
+          background: radial-gradient(ellipse at center, #1f6b45 0%, #0f3d28 55%, #08251a 100%); }
+  .sign p { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: bold; line-height: 1.1;
+            font-size: 11vmin; text-shadow: 0 .6vmin 1.5vmin rgba(0,0,0,.45); }
+  .sign .pl { color: #fff; }
+  .sign .en { color: #ffd76a; }
+  .sign .id { color: #ff6b6b; }
+  .sign .star { position: absolute; color: #ffd76a; font-size: 5vmin; animation: twinkle 2.4s ease-in-out infinite; }
+  @keyframes twinkle { 50% { opacity: .25; transform: scale(.8); } }
   .bar { position: fixed; right: 14px; bottom: 12px; display: flex; gap: 10px; align-items: center;
          font-size: 14px; opacity: .75; transition: opacity .4s; }
   body.idle .bar { opacity: 0; }
@@ -36,10 +45,19 @@
   <div class="slide"><img src="img/6-wayang.webp" alt="Szopka z lalek wayang"></div>
   <div class="slide"><img src="img/7-nastar.webp" alt="Świąteczne ciasteczka nastar i putri salju"></div>
   <div class="slide" data-video="XNv08_73fdY" data-title="Malam Kudus (Cicha noc) – GKDI Worship"></div>
+  <div class="slide sign">
+    <span class="star" style="top:8%;left:10%">★</span>
+    <span class="star" style="top:14%;right:12%;animation-delay:.8s">★</span>
+    <span class="star" style="bottom:12%;left:16%;animation-delay:1.6s">★</span>
+    <span class="star" style="bottom:9%;right:18%;animation-delay:.4s">★</span>
+    <p class="pl">Wesołych Świąt!</p>
+    <p class="en">Merry Christmas!</p>
+    <p class="id">Selamat Natal!</p>
+  </div>
 
   <div class="hint" id="hint">Kliknij lub naciśnij → aby przejść dalej · F = pełny ekran</div>
   <div class="bar">
-    <span class="count" id="count">1 / 8</span>
+    <span class="count" id="count">1 / 9</span>
     <button id="fs" type="button" title="Pełny ekran (F)">⛶</button>
   </div>
 
